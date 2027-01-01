@@ -72,8 +72,8 @@ export function LanyardBadge() {
 
   return (
     <div className="relative mx-auto flex w-full max-w-[460px] flex-col items-center border-t border-zinc-900/10 lg:max-w-none lg:border-t-0 dark:border-white/10">
-      {/* On desktop (lg), extends straight up behind the translucent floating Navbar so the strap emerges naturally from the top edge */}
-      <div className="relative h-[470px] w-[calc(100%+1.5rem)] sm:h-[500px] sm:w-[calc(100%+2.5rem)] lg:-mt-16 lg:h-[515px] lg:w-[calc(100%+3rem)]">
+      {/* On desktop (lg), matches Hero lg:pt-12 (-mt-12 = 0px offset) so the strap starts flush right below the Navbar */}
+      <div className="relative h-[470px] w-[calc(100%+1.5rem)] sm:h-[500px] sm:w-[calc(100%+2.5rem)] lg:-mt-12 lg:h-[515px] lg:w-[calc(100%+3rem)]">
         {mounted && canRender3D ? (
           <Lanyard3DScene
             theme={theme}

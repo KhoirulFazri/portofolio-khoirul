@@ -34,7 +34,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative overflow-x-clip border-b border-zinc-900/[0.08] dark:border-white/[0.08]"
+      className="relative z-0 overflow-x-clip border-b border-zinc-900/[0.08] dark:border-white/[0.08]"
     >
       <div className="mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-12 sm:pb-16 lg:px-8 lg:pt-12 lg:pb-16">
         {/* Main Asymmetric Editorial Split */}
