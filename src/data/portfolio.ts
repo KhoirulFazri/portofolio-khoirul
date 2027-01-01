@@ -1212,6 +1212,11 @@ export const uiStrings = {
     cvCorpTitle: { id: "CV Lengkap - 2 Halaman", en: "Full CV - 2 Pages" },
     cvCorpDesc: { id: "Versi detail dengan foto profil & rincian proyek", en: "Two-page edition with portrait & project breakdown" },
     focusLabel: { id: "Target Peran", en: "Target Roles" },
+    lanyardHint: {
+      id: "Tarik untuk ayun · Klik kartu",
+      en: "Drag to swing · Click card",
+    },
+    flipCard: { id: "Balik 180°", en: "Flip 180°" },
   },
   about: {
     eyebrow: { id: "Profil & Latar Belakang", en: "Profile & Background" },

@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ArrowDownRight, ArrowUpRight, ChevronDown, Download } from "lucide-react";
 import { portfolioData, uiStrings } from "@/data/portfolio";
+import { LanyardBadge } from "./LanyardBadge";
 import { usePortfolio } from "./PortfolioContext";
 
 export function HeroSection() {
@@ -35,23 +36,23 @@ export function HeroSection() {
       id="top"
       className="relative overflow-x-clip border-b border-zinc-900/[0.08] dark:border-white/[0.08]"
     >
-      <div className="mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14 sm:pb-16 lg:px-8 lg:pt-16 lg:pb-18">
-        {/* Top Monochrome Status Strip */}
-        <div className="animate-hero-1 mb-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-zinc-900/[0.08] pb-4 font-mono text-xs text-zinc-600 dark:border-white/[0.09] dark:text-zinc-400">
-          <div className="inline-flex items-center gap-2.5">
-            <span className="relative flex h-2 w-2 shrink-0">
-              <span className="animate-mono-pulse absolute inline-flex h-full w-full rounded-full bg-zinc-950 dark:bg-white" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-zinc-950 dark:bg-white" />
-            </span>
-            <span>{profile.availability[lang]}</span>
-          </div>
-          <span>{profile.location[lang]}</span>
-        </div>
-
+      <div className="mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-12 sm:pb-16 lg:px-8 lg:pt-12 lg:pb-16">
         {/* Main Asymmetric Editorial Split */}
-        <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid items-start gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left Column */}
-          <div className="animate-hero-2 lg:col-span-8">
+          <div className="animate-hero-2 lg:col-span-7">
+            {/* Top Monochrome Status Strip (Single clean line on desktop) */}
+            <div className="animate-hero-1 mb-7 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 border-b border-zinc-900/[0.08] pb-3.5 font-mono text-[11px] text-zinc-600 dark:border-white/[0.09] dark:text-zinc-400">
+              <div className="inline-flex items-center gap-2.5">
+                <span className="relative flex h-2 w-2 shrink-0">
+                  <span className="animate-mono-pulse absolute inline-flex h-full w-full rounded-full bg-zinc-950 dark:bg-white" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-zinc-950 dark:bg-white" />
+                </span>
+                <span>{profile.availability[lang]}</span>
+              </div>
+              <span>{profile.location[lang]}</span>
+            </div>
+
             <p className="font-mono text-xs font-medium text-zinc-500 dark:text-zinc-400">
               {profile.currentRoleTag[lang]}
             </p>
@@ -207,23 +208,9 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Frosted Glass Portrait Frame */}
-          <div className="animate-hero-3 mx-auto w-full max-w-[270px] sm:max-w-[290px] lg:col-span-4 lg:max-w-none">
-            <figure className="glass-panel glass-panel-interactive overflow-hidden rounded-xl p-2">
-              <div className="aspect-[4/5] overflow-hidden rounded-lg bg-zinc-200/70 dark:bg-zinc-900">
-                <img
-                  src={profile.photo}
-                  alt={profile.fullName}
-                  className="h-full w-full object-cover object-top"
-                />
-              </div>
-              <figcaption className="mt-2 flex items-center justify-between px-1.5 pb-0.5 font-mono text-[11px] text-zinc-600 dark:text-zinc-400">
-                <span className="font-medium text-zinc-900 dark:text-zinc-200">
-                  {profile.shortName}
-                </span>
-                <span>S.Kom - 3.80</span>
-              </figcaption>
-            </figure>
+          {/* Right Column: Interactive 3D Physics Hanging Lanyard Badge */}
+          <div className="animate-hero-3 w-full lg:col-span-5">
+            <LanyardBadge />
           </div>
         </div>
 
